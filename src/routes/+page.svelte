@@ -12,34 +12,40 @@
         tr: {
             // YENİ: Fotoğrafı buraya ekledik
             fotograf: "/images/rcant.png", // Eğer senin klasöründe ismi farklıysa (örneğin avatar.png) onu yazabilirsin
-            isim: "Jessica Randall",
-            lokasyon: "Londra, Birleşik Krallık",
-            biyo: '"Ön uç geliştirici ve sıkı bir kitap okuyucusu."',
+            isim: "Remzi Can Tatlıcı",
+            lokasyon: "İstanbul, Türkiye",
+            biyo: '"Teknik Yazılım Uzmanı"',
             paylasButon: "Profili Paylaş",
             sayacMetni: "Dünya çapında",
             sayacSonu: "kez görüntülendi",
             sosyalMedya: [
-                { ad: "GitHub", link: "https://github.com" },
+                { ad: "GitHub", link: "https://github.com/RcanTsoftware" },
                 { ad: "Frontend Mentor", link: "https://frontendmentor.io" },
-                { ad: "LinkedIn", link: "https://linkedin.com" },
-                { ad: "Twitter", link: "https://twitter.com" },
-                { ad: "Instagram", link: "https://instagram.com" },
+                { ad: "LinkedIn", link: "linkedin.com/in/remzi-can-tatlici" },
+                { ad: "X", link: "https://twitter.com" },
+                {
+                    ad: "Instagram",
+                    link: "https://www.instagram.com/remzicantatlici04?igsh=YXBpaHhmbHkweHFs",
+                },
             ],
         },
         en: {
             // YENİ: Fotoğrafı buraya da ekledik
             fotograf: "images/rcant.png",
-            isim: "Jessica Randall",
-            lokasyon: "London, United Kingdom",
-            biyo: '"Front-end developer and avid reader."',
+            isim: "Remzi Can Tatlıcı",
+            lokasyon: "İstanbul, Türkiye",
+            biyo: '"Technical Software Specialist"',
             paylasButon: "Share Profile",
             sayacMetni: "Viewed",
             sayacSonu: "times worldwide",
             sosyalMedya: [
-                { ad: "GitHub", link: "https://github.com" },
+                { ad: "GitHub", link: "https://github.com/RcanTsoftware" },
                 { ad: "Frontend Mentor", link: "https://frontendmentor.io" },
-                { ad: "LinkedIn", link: "https://linkedin.com" },
-                { ad: "Twitter", link: "https://twitter.com" },
+                { ad: "LinkedIn", link: "linkedin.com/in/remzi-can-tatlici" },
+                {
+                    ad: "X",
+                    link: "https://www.instagram.com/remzicantatlici04?igsh=YXBpaHhmbHkweHFs",
+                },
                 { ad: "Instagram", link: "https://instagram.com" },
             ],
         },
