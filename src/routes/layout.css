@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Eğer dosyanın altında senin kendi yazdığın ekstra CSS kodları varsa onlar aynen kalabilir */
