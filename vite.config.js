@@ -5,7 +5,6 @@ import adapter from "@sveltejs/adapter-static";
 export default defineConfig({
   plugins: [
     sveltekit({
-      // SvelteKit yapılandırmasını doğrudan Vite içerisinden dikte ediyoruz
       adapter: adapter({
         pages: "build",
         assets: "build",
@@ -15,4 +14,7 @@ export default defineConfig({
       }),
     }),
   ],
+  css: {
+    postcss: true, // Vite'e projede PostCSS kullanmasını kesin olarak dikte ediyoruz
+  },
 });
