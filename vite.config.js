@@ -1,9 +1,11 @@
 import { sveltekit } from "@sveltejs/kit/vite";
 import { defineConfig } from "vite";
 import adapter from "@sveltejs/adapter-static";
+import tailwindcss from "@tailwindcss/vite"; // Yeni eklenen çizgi
 
 export default defineConfig({
   plugins: [
+    tailwindcss(), // Tailwind'i Vite eklentisi olarak en başa yerleştiriyoruz
     sveltekit({
       adapter: adapter({
         pages: "build",
@@ -14,7 +16,4 @@ export default defineConfig({
       }),
     }),
   ],
-  css: {
-    postcss: true, // Vite'e projede PostCSS kullanmasını kesin olarak dikte ediyoruz
-  },
 });
