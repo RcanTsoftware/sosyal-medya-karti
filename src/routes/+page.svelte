@@ -21,7 +21,10 @@
             sosyalMedya: [
                 { ad: "GitHub", link: "https://github.com/RcanTsoftware" },
                 { ad: "Frontend Mentor", link: "https://frontendmentor.io" },
-                { ad: "LinkedIn", link: "linkedin.com/in/remzi-can-tatlici" },
+                {
+                    ad: "LinkedIn",
+                    link: "https://www.linkedin.com/in/remzi-can-tatlici/",
+                },
                 { ad: "X", link: "https://twitter.com" },
                 {
                     ad: "Instagram",
@@ -41,7 +44,10 @@
             sosyalMedya: [
                 { ad: "GitHub", link: "https://github.com/RcanTsoftware" },
                 { ad: "Frontend Mentor", link: "https://frontendmentor.io" },
-                { ad: "LinkedIn", link: "linkedin.com/in/remzi-can-tatlici" },
+                {
+                    ad: "LinkedIn",
+                    link: "https://www.linkedin.com/in/remzi-can-tatlici/",
+                },
                 {
                     ad: "X",
                     link: "https://www.instagram.com/remzicantatlici04?igsh=YXBpaHhmbHkweHFs",
